@@ -1,8 +1,8 @@
-# BlogApp ✍️
+# BlogApp 
 
 Bu proje, ASP.NET Core MVC ve Entity Framework Core kullanarak geliştirilmiş, modern ve modüler bir Blog uygulamasıdır. Proje mimarisinde genişletilebilirliği artırmak ve veri erişim standartlarını sağlamak için "Repository Design Pattern" kullanılmıştır.
 
-## 🚀 Projenin Özellikleri
+##  Projenin Özellikleri
 
 - **Kimlik Doğrulama ve Yetkilendirme:**
   - Sayfa bazlı yetkilendirme ve Cookie Authentication destekli kullanıcı sistemi.
@@ -30,7 +30,7 @@ Bu proje, ASP.NET Core MVC ve Entity Framework Core kullanarak geliştirilmiş, 
 - **Mimari Katmanlar:** Repository Pattern (`IPostRepository`, `IUserRepository` vb.)
 - **Frontend / Arayüz:** HTML5, CSS3, Bootstrap 5, Razor View Engine & ViewComponents
 
-## 📁 Kurulum ve Çalıştırma
+##  Kurulum ve Çalıştırma
 
 1. Projeyi bilgisayarınıza klonlayın veya indirin.
 2. Terminal üzerinden proje klasörüne (`...\BlogApp\BlogApp`) gidin.
